@@ -14,20 +14,20 @@ https://mm.tt/991002501?t=R1iofDilV0
 There is 3 types of smart contracts within the Request Network. 
 
 1.  Core
-The core contract stores the data. It is as flexible as possible to allow any flow implementation.
+The core contract stores the base data of the request. It is as flexible as possible to allow any flow implementation.
 This modularity architecture will allow us to upgrade more easily to the next versions.
 
-2. Subcontracts (currencies)
-The rules are enforced within the whitelisted subcontracts which rule the currencies (see Actions and Statuses). They specify which action can be done at which moments and detect payments.
+2. Currency contracts
+The rules are enforced within the whitelisted currency contracts which rule the currencies (see Actions and Statuses). They specify which action can be done at which moments and detect payments.
 
-3. Extensions - Available soon
+3. Extensions
 Extensions specify business rules that can be developed on top of Request. 
 Example: the escrow. The escrow keeps the money until either the payer or the payee decides to release it in one direction or the other. It also has an access to release or refund the payment by itself.
 
 ## Actions and Statuses 
 List of actions:
 * Create 
-* Sign (create but don’t broadcast)
+* Sign (create offline but don’t broadcast)
 * Pay (partially or entirely)
 * Add an additional (tips…)
 * Add a subtract (refunds, discounts…)
@@ -36,9 +36,6 @@ List of actions:
 
 All of these Actions can be done by specific people at specific moments. 
 ![Request diagram](https://cdn-images-1.medium.com/max/1000/1*HGJEuIuUNRQGXdBNLLSITw.png)
-
-Note: A payee can create a request without a payer.
-If this function is used, the payee is set when he accepts the request.
 
 When the payer cancels a Request, it is assimilated to a declined Invoice. We will use this notion for the reputation system.
 In addition to the 3 status stored in the blockchain, applications can determine more information about the flow. A Request with a balance equal to the expected amount is considered complete and a Request with a partial payment can be considered in progress.
@@ -70,14 +67,13 @@ More information can be read [here](https://blog.request.network/request-network
 The Request Network Team will release a first format for invoices metadata during Q1 2018. 
 
 ## Fees (Pay the fee / Add your own fee in an application)
-* A REQ fee is burnt when someone creates a Request
-* The amount is 0.1% of the amount of the request. The fee is limited to a max of ~1USD (Test network : 0.002 - more or less the rate on 05/12/2017)
-* The fee is paid by the one who initiated the request: the creator
+* A REQ fee is burnt when someone creates a Request.
+* The amount is 0.1% of the amount of the request. The fee is limited to a max of ~1USD (Test network : 0.002 - more or less the rate on 05/12/2017).
+* The fee is paid by the one who initiated the request: the creator.
 * If the one who broadcasted the transaction is not the one who initiated it, the fee is taken at the moment of the payment and the recipient receives the amount of the request minus the fee.
-* The fee is paid even if the request is declined. It acts as an anti-phishing mechanism
-* The fee is paid in the payment currency, converted to REQ and burnt.
-* To pay a fee from another currency, we need a decentralized exchange. We plan to use Kyber Network. The fee taken by the contract in the currency X is sent to Kyber contract, exchanged for REQ and forwarded to a burning contract.
-* The burning contract can just receive REQ and upon call, burn the tokens.
+* The fee is paid even if the request is declined. It acts as an anti-phishing and anti-spam mechanism.
+* The fee is paid in the payment currency.
+* We will use a decentralized exchange to convert and burn the fee. We plan to use Kyber Network at the moment.
 
 A mechanism to specify several recipients will be implemented inside the request which will allow developer to add a fee when someone creates a request through their application.
 
