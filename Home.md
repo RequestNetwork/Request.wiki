@@ -42,14 +42,14 @@ In addition to the 3 status stored in the blockchain, applications can determine
 
 
 
-## ECDSA Request - how to sign a request and let the user broadcast it (for online payments, Points of sale...) - Available soon
+## ECDSA Request - how to sign a request and let the user broadcast it (for online payments, Points of sale...) - _Available soon_
 When dealing with B2B invoices, you especially need to broadcast your transaction on the blockchain so that your client can detect it automatically. But when you are at a Point of Sale or online, the vendor doesn’t need to broadcast the invoice on the blockchain. If he would do so, he would have to wait for blockchain confirmation and it would add a gas cost.
 
 The solution to bypass the invoice broadcasting is to work on an ECDSA optimization where the seller encrypts his transaction, provides it to the client who accepts the invoice, pays it and broadcasts it in a single transaction.
 Most blockchain systems (including Ethereum & Bitcoin) use the Elliptic Curve Digital Signature Algorithm (ECDSA) for cryptographically signing transactions. We use it to prove that the sender of the transaction had access to a private key and that the transaction has not been changed since it was signed.
 
 
-## Financial flows (How to handle data to manage Invoices, Salaries...) - Available soon
+## Financial flows (How to handle data to manage Invoices, Salaries...) - _Available soon_
 
 Request can handle every flow of money from a point A to a point B.
 
@@ -78,7 +78,7 @@ The Request Network Team will release a first format for invoices metadata durin
 A mechanism to specify several recipients will be implemented inside the request which will allow developer to add a fee when someone creates a request through their application.
 
 
-## Cross Currency - Available soon
+## Cross Currency - _Available soon_
 Documentation for onchain cross currency will be released when implemented. 
 
 With the multiplication of currencies and tokens, people will often be asked to pay in a currency they do not store. To pay a request without owning tokens of the requested currency there are 2 solutions:
@@ -90,7 +90,7 @@ With the multiplication of currencies and tokens, people will often be asked to 
 Both options are interesting depending on the context and users/developers/wallets will be empowered to choose the solution filling the best their need.
 
 
-## Identity - Available soon
+## Identity - _Available soon_
 Documentation for Identity will be released when implemented.
 
 The register allows the payer to verify who is asking the money and allows accounting and auditing systems to be automated.
@@ -110,7 +110,7 @@ https://github.com/ethereum/EIPs/issues/725
 
 https://github.com/ethereum/EIPs/issues/735
 
-## Reputation - Available soon
+## Reputation - _Available soon_
 Documentation for reputation will be released when implemented.
 
 Reputation is used to help users against phishing and save providers from bad payers.
