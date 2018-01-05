@@ -105,12 +105,14 @@ As a reminder of the experience provided by these services, Civic was used by 0x
 We favorise using EIP725 as it aims to be decentralized and non profit.
 
 EIP725 ensures anonymity by allowing one person to create a claim to verify the identity of the user (EIP 735)
+
 https://github.com/ethereum/EIPs/issues/725
 https://github.com/ethereum/EIPs/issues/735
-Reputation - Available soon
+
+##Reputation - Available soon
 Documentation for reputation will be released when implemented.
 
-## Reputation is used to help users against phishing and save providers from bad payers.
+Reputation is used to help users against phishing and save providers from bad payers.
 
 The network is reputation agnostic. Anyone can create a reputation system on top of the protocol and the applications can choose which one to refer to.
 
