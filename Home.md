@@ -109,7 +109,7 @@ EIP725 ensures anonymity by allowing one person to create a claim to verify the 
 https://github.com/ethereum/EIPs/issues/725
 https://github.com/ethereum/EIPs/issues/735
 
-##Reputation - Available soon
+## Reputation - Available soon
 Documentation for reputation will be released when implemented.
 
 Reputation is used to help users against phishing and save providers from bad payers.
