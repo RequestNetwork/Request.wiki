@@ -107,6 +107,7 @@ We favorise using EIP725 as it aims to be decentralized and non profit.
 EIP725 ensures anonymity by allowing one person to create a claim to verify the identity of the user (EIP 735)
 
 https://github.com/ethereum/EIPs/issues/725
+
 https://github.com/ethereum/EIPs/issues/735
 
 ## Reputation - Available soon
