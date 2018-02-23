@@ -31,7 +31,7 @@ List of actions:
 * Pay (partially or entirely)
 * Add an additional (tips…)
 * Add a subtract (refunds, discounts…)
-* Accept (useful for invoices which have a later due date…)
+* Accept (useful to recognize an invoice which have a later due date. It is not mandatory to accept a request to pay it)
 * Cancel
 
 All of these Actions can be done by specific people at specific moments. 
