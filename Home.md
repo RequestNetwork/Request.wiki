@@ -42,7 +42,7 @@ In addition to the 3 status stored in the blockchain, applications can determine
 
 
 
-## ECDSA Request - how to sign a request and let the user broadcast it (for online payments, Points of sale...) - _Available soon_
+## ECDSA Request - how to sign a request and let the user broadcast it (for online payments, Points of sale...)
 When dealing with B2B invoices, you especially need to broadcast your transaction on the blockchain so that your client can detect it automatically. But when you are at a Point of Sale or online, the vendor doesn’t need to broadcast the invoice on the blockchain. If he would do so, he would have to wait for blockchain confirmation and it would add a gas cost.
 
 The solution to bypass the invoice broadcasting is to work on an ECDSA optimization where the seller encrypts his transaction, provides it to the client who accepts the invoice, pays it and broadcasts it in a single transaction.
@@ -69,11 +69,10 @@ The Request Network Team will release a first format for invoices metadata durin
 ## Fees (Pay the fee / Add your own fee in an application)
 * A REQ fee is burnt when someone creates a Request.
 * The amount is 0.1% of the amount of the request. The fee is limited to a max of ~1USD (Test network : 0.002 - more or less the rate on 05/12/2017).
-* The fee is paid by the one who initiated the request: the creator.
-* If the one who broadcasted the transaction is not the one who initiated it, the fee is taken at the moment of the payment and the recipient receives the amount of the request minus the fee.
+* The fee is paid by the one who broadcast the request
 * The fee is paid even if the request is declined. It acts as an anti-phishing and anti-spam mechanism.
-* The fee is paid in the payment currency.
-* We will use a decentralized exchange to convert and burn the fee. We plan to use Kyber Network at the moment.
+* The fee is paid in Ethers.
+* We use a decentralized exchange to convert and burn the fee. We plan to use Kyber Network at the moment.
 
 A mechanism to specify several recipients will be implemented inside the request which will allow developer to add a fee when someone creates a request through their application.
 
@@ -90,9 +89,14 @@ With the multiplication of currencies and tokens, people will often be asked to 
 Both options are interesting depending on the context and users/developers/wallets will be empowered to choose the solution filling the best their need.
 
 
-## Identity - _Available soon_
-Documentation for Identity will be released when implemented.
+## Identity 
 
+###Separation of ID and wallet
+In the blockchain world, an address can take on different meanings. The distinction between ID and wallet address is becoming clearer and clearer, notably when looking at the EIP725 and EIP735.
+
+In request a payer can receive requests sent to his ID and is able to pay with another address if needed.
+
+###Register - _Available soon_
 The register allows the payer to verify who is asking the money and allows accounting and auditing systems to be automated.
 
 The network is registration agnostic. Anyone can create a registration system on top of the protocol and the applications can choose which one to refer to.
@@ -109,6 +113,13 @@ EIP725 ensures anonymity by allowing one person to create a claim to verify the 
 https://github.com/ethereum/EIPs/issues/725
 
 https://github.com/ethereum/EIPs/issues/735
+
+
+###Multi-recipient management flows
+Request Network is not bound to the current limitations of the financial system and aims to tackle the reality of payments best. Today, when you pay somewhere, your money is split between different payees — we usually count at least 3 payees between the payment provider, the taxes, and a seller/provider. In many cases, this results in having some parties incur a debt with another one at the moment of payment (company debt to tax office for example).
+
+Request allows to split the funds right at the moment of payment and instead of having one payee, Request manages an array of payees.
+
 
 ## Reputation - _Available soon_
 Documentation for reputation will be released when implemented.
