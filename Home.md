@@ -115,7 +115,7 @@ https://github.com/ethereum/EIPs/issues/725
 https://github.com/ethereum/EIPs/issues/735
 
 
-###Multi-recipient management flows
+## Multi-recipient management flows
 Request Network is not bound to the current limitations of the financial system and aims to tackle the reality of payments best. Today, when you pay somewhere, your money is split between different payees — we usually count at least 3 payees between the payment provider, the taxes, and a seller/provider. In many cases, this results in having some parties incur a debt with another one at the moment of payment (company debt to tax office for example).
 
 Request allows to split the funds right at the moment of payment and instead of having one payee, Request manages an array of payees.
