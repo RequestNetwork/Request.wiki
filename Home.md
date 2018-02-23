@@ -120,6 +120,9 @@ Request Network is not bound to the current limitations of the financial system 
 
 Request allows to split the funds right at the moment of payment and instead of having one payee, Request manages an array of payees.
 
+To manage an array of payees, the smart contracts also manage an array of balances and expected amounts per payee. 
+The main payee can do all the actions while the other ones are just observers. Except when it comes to the refund. Any payee can refund their own part of the invoice from their ID address or their wallet address.
+
 
 ## Reputation - _Available soon_
 Documentation for reputation will be released when implemented.
