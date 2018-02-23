@@ -2,9 +2,9 @@
 This is the very beginning of a wiki gathering the necessary information to build and innovate on Request. Note that many features (including extensions and adding more currencies) are not yet documented nor implemented as the project is still early and we decided to publish features continuously rather than wait longer and publish a complete product.
 
 ## Additional documentations
-[JS Library](https://github.com/RequestNetwork/requestNetwork.js)
+[JS Library](https://github.com/RequestNetwork/requestNetwork/tree/master/packages/requestNetwork.js)
 
-[Smart contracts](https://github.com/RequestNetwork/Request_SmartContracts)
+[Smart contracts](https://github.com/RequestNetwork/requestNetwork/tree/master/packages/requestNetworkSmartContracts)
 
 ## Ecosystem environment
 A mindmap was created to gather high level information about the protocol and the use cases, feel free to have a look:
