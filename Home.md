@@ -91,12 +91,12 @@ Both options are interesting depending on the context and users/developers/walle
 
 ## Identity 
 
-###Separation of ID and wallet
+### Separation of ID and wallet
 In the blockchain world, an address can take on different meanings. The distinction between ID and wallet address is becoming clearer and clearer, notably when looking at the EIP725 and EIP735.
 
 In request a payer can receive requests sent to his ID and is able to pay with another address if needed.
 
-###Register - _Available soon_
+### Register - _Available soon_
 The register allows the payer to verify who is asking the money and allows accounting and auditing systems to be automated.
 
 The network is registration agnostic. Anyone can create a registration system on top of the protocol and the applications can choose which one to refer to.
