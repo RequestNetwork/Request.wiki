@@ -35,9 +35,7 @@ List of actions:
 * Cancel
 
 All of these Actions can be done by specific people at specific moments. 
-![Request diagram](https://cdn-images-1.medium.com/max/1000/1*HGJEuIuUNRQGXdBNLLSITw.png)
-
-[UPDATE : A request can now be paid and refunded or someone can add Additionals/Subtracts in the Created status. Schema will soon be updated.]
+![Request diagram](https://imgur.com/WBUmhp6)
 
 When the payer cancels a Request, it is assimilated to a declined Invoice. We will use this notion for the reputation system.
 In addition to the 3 status stored in the blockchain, applications can determine more information about the flow. A Request with a balance equal to the expected amount is considered complete and a Request with a partial payment can be considered in progress.
